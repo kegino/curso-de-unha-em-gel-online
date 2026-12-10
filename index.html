@@ -15,6 +15,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      // Anti-flash: ao recarregar numa rota (#/blog, #/blog/<artigo>, #/produtos),
+      // esconde o conteúdo da página principal antes da primeira pintura.
+      // O roteador no fim do <body> remove esta classe ao ativar a página certa.
+      (function () {
+        var h = location.hash || '';
+        if (h.indexOf('#/') === 0 && h !== '#/') {
+          document.documentElement.classList.add('boot-route');
+        }
+      })();
+    </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -388,6 +399,7 @@
 
 
       /* BLOG — PÁGINAS */
+      html.boot-route main, html.boot-route .sticky-cta { display: none !important; }
       body.on-blog .sticky-cta, body.on-checkout .sticky-cta { display: none !important; }
       .page-view { display: none; }
       .page-view.active { display: block; }
@@ -1414,6 +1426,7 @@
         }
         window.addEventListener('hashchange', route);
         route();
+        document.documentElement.classList.remove('boot-route');
       })();
     </script>
   </body>
