@@ -56,7 +56,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-zinc-900 py-5 text-center text-xs text-zinc-500">
+      <div className="border-t border-zinc-900 py-5 text-center text-xs text-zinc-400">
         © {new Date().getFullYear()} {SITE.domain} — Divulgação autorizada como afiliado Kiwify. Pagamento 100% seguro com garantia de {SITE.guaranteeDays} dias.
       </div>
     </footer>
