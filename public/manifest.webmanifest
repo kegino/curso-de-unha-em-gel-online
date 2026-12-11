@@ -1,0 +1,18 @@
+{
+  "name": "Curso de Unha em Gel Online — Academia Nails",
+  "short_name": "Academia Nails",
+  "description": "Curso de unha em gel online Alongamentos Express Molde F1 com 4 técnicas, 4 certificados e acesso vitalício.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#db2777",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

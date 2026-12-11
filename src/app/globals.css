@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #09090b;
+    color: #f4f4f5;
+  }
+
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased selection:bg-brand-500/30 selection:text-brand-100;
+  }
+}
+
+/* Tipografia limpa para artigos do blog */
+.article-prose h2 {
+  @apply mt-9 mb-3 font-display text-2xl font-bold tracking-tight text-white;
+}
+
+.article-prose h3 {
+  @apply mt-6 mb-2 text-lg font-bold text-brand-200;
+}
+
+.article-prose p {
+  @apply mb-4 leading-relaxed text-zinc-300;
+}
+
+.article-prose ul,
+.article-prose ol {
+  @apply mb-5 ml-5 space-y-2 text-zinc-300;
+}
+
+.article-prose ul {
+  @apply list-disc;
+}
+
+.article-prose ol {
+  @apply list-decimal;
+}
+
+.article-prose li strong {
+  @apply text-white;
+}
+
+.article-prose a {
+  @apply font-semibold text-brand-400 underline decoration-brand-500/50 underline-offset-4 transition-colors hover:text-brand-300;
+}
+
+.article-prose table {
+  @apply my-6 w-full border-collapse overflow-hidden rounded-xl border border-zinc-800 text-sm;
+}
+
+.article-prose th {
+  @apply bg-zinc-900 px-4 py-3 text-left font-bold text-white;
+}
+
+.article-prose td {
+  @apply border-t border-zinc-800 px-4 py-3 text-zinc-300;
+}
+
+.article-prose img {
+  @apply my-6 w-full rounded-2xl border border-zinc-800 object-cover;
+}
+
+.article-prose .cta-box,
+.article-prose .callout {
+  @apply my-6 rounded-2xl border border-brand-500/30 bg-brand-500/10 p-5 text-zinc-100;
+}

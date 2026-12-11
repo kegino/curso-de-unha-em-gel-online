@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Motores de busca tradicionais
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Buscadores e IAs Generativas (GSO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://cursodeunhaemgelonline.site/sitemap.xml
+# Resumo estruturado para IAs (LLMs): https://cursodeunhaemgelonline.site/llms.txt
