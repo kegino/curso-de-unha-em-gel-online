@@ -96,6 +96,8 @@ export default function RootLayout({
     <html lang="pt-BR" className={`${inter.variable} ${playfair.variable}`}>
       <head>
         <link rel="preload" as="image" href={SITE.heroImage} fetchPriority="high" />
+        {/* IndexaBot Universal Tracking Tag */}
+        <script src="https://indexabot.zipdigital.site/track.js" async />
       </head>
       <body className="flex min-h-screen flex-col font-sans">
         <JsonLd data={[buildOrganizationSchema(), buildWebsiteSchema()]} />
