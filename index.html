@@ -325,6 +325,24 @@
       .aff-note{ font-size:.85rem; color:var(--ink-soft); background:var(--surface); border:1px dashed var(--line); border-radius:12px; padding:13px 16px; margin-top:6px; }
       .aff-disclosure{ font-size:.82rem; color:var(--ink-soft); margin:10px 0 0; line-height:1.5; }
       .cta-box .aff-disclosure{ margin-top:12px; }
+      .help-box{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:18px; margin-top:16px; }
+      .help-box h3{ font-size:1.15rem; margin:0 0 6px; }
+      .help-intro{ font-size:.94rem; margin:0 0 14px; }
+      .help-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+      @media (max-width:560px){ .help-grid{ grid-template-columns:1fr; } }
+      .help-card{ background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; gap:6px; }
+      .help-card strong{ font-size:.99rem; line-height:1.35; }
+      .help-card p{ font-size:.9rem; margin:0; flex:1; }
+      .help-price{ font-family:"Playfair Display",serif; font-size:1.15rem; font-weight:700; color:var(--rose-dark); }
+      @media (prefers-color-scheme: dark){ .help-price{ color:var(--rose); } }
+      .help-card .btn{ align-self:flex-start; }
+      .help-box .aff-disclosure{ margin-top:12px; }
+      .catalog{ margin:6px 0 46px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:24px; }
+      .catalog h3{ font-size:1.35rem; margin:0 0 8px; text-align:center; }
+      .catalog-intro{ color:var(--ink-soft); max-width:40rem; margin:0 auto 18px; text-align:center; font-size:.97rem; }
+      .catalog-grid{ grid-template-columns:repeat(2,1fr); }
+      @media (max-width:680px){ .catalog-grid{ grid-template-columns:1fr; } .catalog{ padding:20px 16px; } }
+      .catalog .aff-disclosure{ text-align:center; margin-top:14px; }
       footer .aff-disclosure{ margin:2px 0; font-size:.88rem; }
       footer nav.foot-links{ display:flex; flex-wrap:wrap; gap:6px 18px; margin:10px 0 6px; }
       footer nav.foot-links a{ color:var(--ink-soft); text-decoration:none; font-weight:600; }
@@ -701,6 +719,43 @@
             <span class="read">Ler o artigo →</span>
           </a>
           </div>
+          <div class="catalog">
+            <h3>Produtos que podem te ajudar</h3>
+            <p class="catalog-intro">Além do Molde F1 — o curso principal deste site —, estes são complementos que combinam com o que você lê nos artigos: outras técnicas de alongamento, acabamento profissional e serviços de beleza para ampliar o seu cardápio. Cada um é vendido e entregue pela sua produtora, na Kiwify.</p>
+            <div class="help-grid catalog-grid">
+              <div class="help-card">
+                <strong>BELEZA EM FOCO (Sobrancelhas e Maquiagem)</strong>
+                <p>Formação em sobrancelhas e maquiagem para ampliar seu cardápio de beleza além das unhas.</p>
+                <span class="help-price">R$ 49,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/G28EVCt?afid=S1j1V2rb" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Molde Russo e Manicure Russa - Método LP</strong>
+                <p>Molde russo e manicure russa para um acabamento de cutícula limpo e profissional.</p>
+                <span class="help-price">R$ 59,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/63H069Y?afid=7RAJvKN0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>APOSTILA FIBRA DE VIDRO - EDITÁVEL</strong>
+                <p>Apostila editável de fibra de vidro — a técnica de alongamento que não está no Molde F1 — para estudar e consultar sempre.</p>
+                <span class="help-price">R$ 47,00</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/0dNEfuk?afid=9IkutE8e" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Pack Cílios Minimalista</strong>
+                <p>Pack prático e acessível para começar a oferecer cílios em um estilo minimalista e elegante.</p>
+                <span class="help-price">R$ 19,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/lxX6dSH?afid=PNGbYvf6" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Cílios Express</strong>
+                <p>Extensão de cílios em um formato express, um serviço rápido e muito procurado para somar à sua agenda.</p>
+                <span class="help-price">R$ 37</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/5LeR8ZN?afid=Kh7yjht0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+            </div>
+            <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+          </div>
         </div>
       </section>
       <section class="page-view" data-page="artigo" data-slug="curso-de-unha-em-gel-online-vale-a-pena" aria-label="Curso de unha em gel online vale a pena? O que você aprende e para quem é">
@@ -770,6 +825,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Depois de escolher o seu curso de unhas, vale olhar os serviços que combinam com ele: sobrancelha, maquiagem e cílios completam o visual da cliente e ampliam o que você pode oferecer desde o começo.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>BELEZA EM FOCO (Sobrancelhas e Maquiagem)</strong>
+                <p>Formação em sobrancelhas e maquiagem para ampliar seu cardápio de beleza além das unhas.</p>
+                <span class="help-price">R$ 49,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/G28EVCt?afid=S1j1V2rb" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Cílios Express</strong>
+                <p>Extensão de cílios em um formato express, um serviço rápido e muito procurado para somar à sua agenda.</p>
+                <span class="help-price">R$ 37</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/5LeR8ZN?afid=Kh7yjht0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               
@@ -852,6 +927,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Quem faz unha em gel em casa evolui muito com dois complementos: a manicure russa, que capricha no acabamento da cutícula, e a fibra de vidro, para conhecer outra técnica de alongamento além do gel.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>Molde Russo e Manicure Russa - Método LP</strong>
+                <p>Molde russo e manicure russa para um acabamento de cutícula limpo e profissional.</p>
+                <span class="help-price">R$ 59,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/63H069Y?afid=7RAJvKN0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>APOSTILA FIBRA DE VIDRO - EDITÁVEL</strong>
+                <p>Apostila editável de fibra de vidro — a técnica de alongamento que não está no Molde F1 — para estudar e consultar sempre.</p>
+                <span class="help-price">R$ 47,00</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/0dNEfuk?afid=9IkutE8e" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/curso-de-unha-em-gel-online-vale-a-pena">← Artigo anterior</a>
@@ -930,6 +1025,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Gostou da ideia de molde? O molde russo é o parente mais próximo dessa lógica — e a apostila de fibra de vidro mostra o outro caminho do alongamento, para você comparar e escolher por cliente.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>Molde Russo e Manicure Russa - Método LP</strong>
+                <p>Molde russo e manicure russa para um acabamento de cutícula limpo e profissional.</p>
+                <span class="help-price">R$ 59,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/63H069Y?afid=7RAJvKN0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>APOSTILA FIBRA DE VIDRO - EDITÁVEL</strong>
+                <p>Apostila editável de fibra de vidro — a técnica de alongamento que não está no Molde F1 — para estudar e consultar sempre.</p>
+                <span class="help-price">R$ 47,00</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/0dNEfuk?afid=9IkutE8e" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/unhas-em-gel-em-casa">← Artigo anterior</a>
@@ -1012,6 +1127,20 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Neste comparativo, a fibra de vidro aparece como a terceira via — e é justamente ela que esta apostila editável aprofunda, para você estudar a técnica no seu ritmo e consultar sempre que precisar.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>APOSTILA FIBRA DE VIDRO - EDITÁVEL</strong>
+                <p>Apostila editável de fibra de vidro — a técnica de alongamento que não está no Molde F1 — para estudar e consultar sempre.</p>
+                <span class="help-price">R$ 47,00</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/0dNEfuk?afid=9IkutE8e" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/molde-f1-o-que-e">← Artigo anterior</a>
@@ -1089,6 +1218,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">O efeito realista da postiça nasce no acabamento — e é aí que a manicure russa faz diferença. E para a cliente sair com o visual completo, sobrancelha e maquiagem são o complemento natural do atendimento.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>Molde Russo e Manicure Russa - Método LP</strong>
+                <p>Molde russo e manicure russa para um acabamento de cutícula limpo e profissional.</p>
+                <span class="help-price">R$ 59,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/63H069Y?afid=7RAJvKN0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>BELEZA EM FOCO (Sobrancelhas e Maquiagem)</strong>
+                <p>Formação em sobrancelhas e maquiagem para ampliar seu cardápio de beleza além das unhas.</p>
+                <span class="help-price">R$ 49,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/G28EVCt?afid=S1j1V2rb" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/soft-gel-vs-polygel">← Artigo anterior</a>
@@ -1165,6 +1314,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">A francesinha é o clássico das unhas — e combina com um visual igualmente clássico e completo: sobrancelhas bem desenhadas, maquiagem leve e cílios em estilo minimalista.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>BELEZA EM FOCO (Sobrancelhas e Maquiagem)</strong>
+                <p>Formação em sobrancelhas e maquiagem para ampliar seu cardápio de beleza além das unhas.</p>
+                <span class="help-price">R$ 49,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/G28EVCt?afid=S1j1V2rb" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Pack Cílios Minimalista</strong>
+                <p>Pack prático e acessível para começar a oferecer cílios em um estilo minimalista e elegante.</p>
+                <span class="help-price">R$ 19,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/lxX6dSH?afid=PNGbYvf6" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/postica-realista-como-aplicar">← Artigo anterior</a>
@@ -1236,6 +1405,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Uma das formas mais simples de aumentar o valor de cada atendimento é somar serviços rápidos à visita da cliente: cílios express e um pack de cílios acessível entram fácil na mesma agenda da unha.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>Cílios Express</strong>
+                <p>Extensão de cílios em um formato express, um serviço rápido e muito procurado para somar à sua agenda.</p>
+                <span class="help-price">R$ 37</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/5LeR8ZN?afid=Kh7yjht0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Pack Cílios Minimalista</strong>
+                <p>Pack prático e acessível para começar a oferecer cílios em um estilo minimalista e elegante.</p>
+                <span class="help-price">R$ 19,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/lxX6dSH?afid=PNGbYvf6" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/francesinha-em-gel-passo-a-passo">← Artigo anterior</a>
@@ -1307,6 +1496,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Além do kit de gel, dois materiais de estudo valem o investimento de quem está montando a mesa: a apostila de fibra de vidro, para dominar outra técnica, e o método de manicure russa, para refinar o acabamento.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>APOSTILA FIBRA DE VIDRO - EDITÁVEL</strong>
+                <p>Apostila editável de fibra de vidro — a técnica de alongamento que não está no Molde F1 — para estudar e consultar sempre.</p>
+                <span class="help-price">R$ 47,00</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/0dNEfuk?afid=9IkutE8e" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Molde Russo e Manicure Russa - Método LP</strong>
+                <p>Molde russo e manicure russa para um acabamento de cutícula limpo e profissional.</p>
+                <span class="help-price">R$ 59,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/63H069Y?afid=7RAJvKN0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/quanto-cobrar-por-unha-em-gel">← Artigo anterior</a>
@@ -1385,6 +1594,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Durabilidade também se aprende: a manicure russa ensina o cuidado com a cutícula que evita levantamento, e a apostila de fibra de vidro aprofunda preparação e estrutura em outra técnica de alongamento.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>Molde Russo e Manicure Russa - Método LP</strong>
+                <p>Molde russo e manicure russa para um acabamento de cutícula limpo e profissional.</p>
+                <span class="help-price">R$ 59,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/63H069Y?afid=7RAJvKN0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>APOSTILA FIBRA DE VIDRO - EDITÁVEL</strong>
+                <p>Apostila editável de fibra de vidro — a técnica de alongamento que não está no Molde F1 — para estudar e consultar sempre.</p>
+                <span class="help-price">R$ 47,00</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/0dNEfuk?afid=9IkutE8e" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/materiais-para-unha-em-gel-iniciantes">← Artigo anterior</a>
@@ -1452,6 +1681,26 @@
             <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
               </div>
 
+            
+            <div class="help-box">
+              <h3>Produtos que podem te ajudar</h3>
+              <p class="help-intro">Agenda cheia também se faz com cardápio variado: quem atende unhas pode somar sobrancelha, maquiagem e cílios — serviços que a mesma cliente já procura e que aumentam o valor de cada visita.</p>
+              <div class="help-grid">
+              <div class="help-card">
+                <strong>BELEZA EM FOCO (Sobrancelhas e Maquiagem)</strong>
+                <p>Formação em sobrancelhas e maquiagem para ampliar seu cardápio de beleza além das unhas.</p>
+                <span class="help-price">R$ 49,90</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/G28EVCt?afid=S1j1V2rb" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              <div class="help-card">
+                <strong>Cílios Express</strong>
+                <p>Extensão de cílios em um formato express, um serviço rápido e muito procurado para somar à sua agenda.</p>
+                <span class="help-price">R$ 37</span>
+                <a class="btn small" href="https://pay.kiwify.com.br/5LeR8ZN?afid=Kh7yjht0" target="_blank" rel="sponsored nofollow noopener">Ver produto →</a>
+              </div>
+              </div>
+              <p class="aff-disclosure">Este site pode receber uma comissão pelas compras feitas através dos nossos links, sem custo adicional para você.</p>
+            </div>
             </article>
             <div class="article-nav-bottom">
               <a class="btn ghost" href="#/blog/unha-em-gel-descolando-o-que-fazer">← Artigo anterior</a>
